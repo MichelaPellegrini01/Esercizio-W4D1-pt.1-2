@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>MIKY JOBS</title>
+</head>
+
+
+<body>
+
+    <div class="pagina">
+        <header>
+            <img src="logomikyjobs.png" alt="logomikyjobs">
+            <div class="icone">
+                <h1>Cerchi lavoro? Ti aiuta Miky</h1>
+                <div>
+                    <ul class="icon-list">
+                        <li><i data-lucide="menu"></i></li>
+                        <li><i data-lucide="heart-handshake"></i></li>
+                        <li><i data-lucide="user"></i></li>
+                    </ul>
+
+                </div>
+
+                <div class="containerInput">
+                    <p class="pInput"><i data-lucide="search"></i>Che lavoro stai cercando?</p>
+                    <input id="tipoLav" type="text" placeholder="Categoria lavoro">
+                </div>
+
+                <div class="containerInput">
+                    <p class="pInput"><i data-lucide="map-pin"></i>Dove lo stai cercando?</p>
+                    <input id="luogo" type="text" placeholder="Scrivi il luogo">
+                    <button type="button" id="bottoneRicerca">Cerca</button>
+                </div>
+
+                <div><ul id="risultatiRicerca"></ul></div>
+        </header>
+        <aside>
+            <img src="logomikyjobs.png" alt="logomikyjobs">
+            <h3>Ti va di raccontarci la tua esperzienza?</h3>
+                <input class="recensione" type="text" placeholder="Dicci come sta andando!" style="color: red;">
+                <button type="button" onclick="alert('Recensione inviata!')">Invia</button>
+
+                <p class="cookies"><i data-lucide="cookie"></i>Utilizziamo i cookie per personalizzare contenuti , annunci e migliorare
+                    i propri servizi. Vengono utilizzati anche cookie essenziali per fornire informazioni ai datori di
+                    lavoro circa il numero di click ricevuto dai loro annunci.</p>
+                <button type="button">Accetto</button>
+                <button type="button">Rifiuto</button>
+
+        </aside>
+
+    </div>
+
+<footer>
+     <table class="footer">
+            <tr>
+                <th>DOVE TROVARCI</th>
+                <th>EMAIL</th>
+                <th>NUMERO DI TELEFONO</th>
+            </tr>
+            <tr>
+                <td id="indirizzo">Roma, zona Eur</td>
+                <td>mikyjobs@lavori.com</td>
+                <td>+39 333-2211456</td>
+            </tr>
+        </table>
+</footer>
+
+
+
+
+
+
+    <script src="scaricabile.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>
